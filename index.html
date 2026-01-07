@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خطة العناية بالشعر</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #fef9f3;
+    padding: 10px;
+    color: #333;
+  }
+
+  h1 {
+    text-align: center;
+    color: #4b3f72;
+    font-size: 1.4rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    table-layout: fixed;
+  }
+
+  th, td {
+    border: 2px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+    word-wrap: break-word;
+  }
+
+  th {
+    background-color: #4b3f72;
+    color: #fff;
+  }
+
+  tr:nth-child(even) {
+    background-color: #f3f1f6;
+  }
+
+  .category {
+    font-weight: bold;
+    color: #d2691e;
+  }
+
+  .minox-ok {
+    color: #2e7d32;
+    font-weight: bold;
+  }
+
+  .minox-no {
+    color: #c62828;
+    font-weight: bold;
+  }
+
+  /* ===== Responsive for small screens (320px+) ===== */
+  @media screen and (max-width: 480px) {
+    table, thead, tbody, th, td, tr {
+      display: block;
+    }
+
+    thead {
+      display: none;
+    }
+
+    tr {
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 8px;
+      background: #fff;
+    }
+
+    td {
+      border: none;
+      border-bottom: 1px solid #eee;
+      text-align: right;
+      padding-left: 50%;
+      position: relative;
+    }
+
+    td::before {
+      content: attr(data-label);
+      position: absolute;
+      left: 10px;
+      width: 45%;
+      font-weight: bold;
+      text-align: left;
+      color: #4b3f72;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<h1>خطة العناية بالشعر الأسبوعية</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>اليوم</th>
+      <th>الترطيب / التصفيف</th>
+      <th>العلاج (زيوت / سدر)</th>
+      <th>المينوكسيديل</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td data-label="اليوم">السبت</td>
+      <td data-label="الترطيب / التصفيف" class="category">
+        جل بذور الكتان<br>
+        نقطة زيت على الأطراف (اختياري)
+      </td>
+      <td data-label="العلاج">—</td>
+      <td data-label="المينوكسيديل" class="minox-ok">
+        مساءً<br>
+        فروة نظيفة وجافة
+      </td>
+    </tr>
+
+    <tr>
+      <td data-label="اليوم">الأحد</td>
+      <td data-label="الترطيب / التصفيف" class="category">
+        جل بذور الكتان
+      </td>
+      <td data-label="العلاج">—</td>
+      <td data-label="المينوكسيديل" class="minox-ok">
+        مساءً
+      </td>
+    </tr>
+
+    <tr>
+      <td data-label="اليوم">الاثنين</td>
+      <td data-label="الترطيب / التصفيف" class="category">
+        جل بذور الكتان بعد الغسيل
+      </td>
+      <td data-label="العلاج" class="category">
+        حمام زيت (أرجان + جوز هند + لوز + روزماري)<br>
+        ساعتين ثم شامبو بدون سلفات
+      </td>
+      <td data-label="المينوكسيديل" class="minox-no">
+        ❌ لا يُستخدم
+      </td>
+    </tr>
+
+    <tr>
+      <td data-label="اليوم">الثلاثاء</td>
+      <td data-label="الترطيب / التصفيف" class="category">
+        جل بذور الكتان<br>
+        نقطة زيت على الأطراف (اختياري)
+      </td>
+      <td data-label="العلاج">—</td>
+      <td data-label="المينوكسيديل" class="minox-ok">
+        مساءً
+      </td>
+    </tr>
+
+    <tr>
+      <td data-label="اليوم">الأربعاء</td>
+      <td data-label="الترطيب / التصفيف" class="category">
+        جل بذور الكتان بعد الغسيل
+      </td>
+      <td data-label="العلاج" class="category">
+        سدر + جل بذور كتان<br>
+        (زبادي + عسل اختياري)<br>
+        30–40 دقيقة
+      </td>
+      <td data-label="المينوكسيديل" class="minox-no">
+        ❌ لا يُستخدم
+      </td>
+    </tr>
+
+    <tr>
+      <td data-label="اليوم">الخميس</td>
+      <td data-label="الترطيب / التصفيف" class="category">
+        جل بذور الكتان
+      </td>
+      <td data-label="العلاج">—</td>
+      <td data-label="المينوكسيديل" class="minox-ok">
+        مساءً
+      </td>
+    </tr>
+
+    <tr>
+      <td data-label="اليوم">الجمعة</td>
+      <td data-label="الترطيب / التصفيف" class="category">
+        جل بذور الكتان<br>
+        نقطة زيت على الأطراف عند الحاجة
+      </td>
+      <td data-label="العلاج">—</td>
+      <td data-label="المينوكسيديل" class="minox-ok">
+        مساءً
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
